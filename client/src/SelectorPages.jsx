@@ -165,7 +165,7 @@ export function SelectorPages(props){
                   setWarning(true);
                 } else if(props.selectedFlavors.length != 2 && props.scoops === 'Small'){
                   setWarning(true);
-                } else if(props.selectedFlavors.length != 4 && props.scopps === 'Large'){
+                } else if(props.selectedFlavors.length != 4 && props.scoops === 'Large'){
                   setWarning(true);
                 } else {
                   props.setStatus('addToppings');
@@ -176,7 +176,7 @@ export function SelectorPages(props){
                   setWarning(true);
                 } else if(props.selectedFlavors.length < 2 && props.scoops === 'Small'){
                   setWarning(true);
-                } else if(props.selectedFlavors.length < 4 && props.scopps === 'Large'){
+                } else if(props.selectedFlavors.length < 4 && props.scoops === 'Large'){
                   setWarning(true);
                 } else {
                   props.submitOrder();

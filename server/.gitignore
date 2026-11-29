@@ -1,2 +1,3 @@
 # Environment variables (Sensitive Info)
 .env
+node_modules

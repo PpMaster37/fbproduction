@@ -9,7 +9,11 @@ import path from 'path';
 const dir = import.meta.dirname;
 const app = express();
 
-const port = process.env.PORT;
+const port = process.env.PORT || 5000;
+if (!process.env.DB_CONNECTION_STRING) {
+  console.error('DB_CONNECTION_STRING is not set — check server/.env');
+  process.exit(1);
+}
 
 let flavorArray = [];
 

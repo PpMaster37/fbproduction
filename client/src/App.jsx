@@ -3,11 +3,11 @@ import './App.css'
 import axios from 'axios';
 import {AnimatePresence, motion} from 'motion/react';
 import { SelectorPages } from './SelectorPages';
-import { clear } from 'console';
 
-const clearAPI = 'https://frostbit-kqe4.onrender.com/mongoClear';
-const postOrderAPI = 'https://frostbit-kqe4.onrender.com/orderUpdate';
-const getFlavorsAPI = 'https://frostbit-kqe4.onrender.com/flavors';
+const API_BASE = import.meta.env.VITE_API_URL || '';
+const clearAPI = '${API_BASE}/mongoClear';
+const postOrderAPI = '${API_BASE}/orderUpdate';
+const getFlavorsAPI = '${API_BASE}/flavors';
 
 async function clearDatabase(){
   try{
