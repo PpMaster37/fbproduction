@@ -5,9 +5,9 @@ import {AnimatePresence, motion} from 'motion/react';
 import { SelectorPages } from './SelectorPages';
 
 const API_BASE = import.meta.env.VITE_API_URL || '';
-const clearAPI = '${API_BASE}/mongoClear';
-const postOrderAPI = '${API_BASE}/orderUpdate';
-const getFlavorsAPI = '${API_BASE}/flavors';
+const clearAPI = `${API_BASE}/mongoClear`;
+const postOrderAPI = `${API_BASE}/orderUpdate`;
+const getFlavorsAPI = `${API_BASE}/flavors`;
 
 async function clearDatabase(){
   try{
